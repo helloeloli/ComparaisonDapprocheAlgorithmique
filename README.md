@@ -12,7 +12,7 @@ Ce projet est un système des gestion d'un centre hospitalié développé en C.
 > Shreya ANGIA <br>
 > Ambre Guillaumin-Torres
 
-Groupe 5 - IUT Clermont Auvergne - BUT Informatique
+Groupe 5 - 1er Année - IUT Clermont Auvergne - BUT Informatique
 
 ## :diamond_shape_with_a_dot_inside: Fonctionnalités
 
